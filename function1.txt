@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+void multiplication(int, int, int);
+
+int main() {
+    multiplication(10, 20, 2);
+
+    return 0;
+}
+
+void multiplication(int a, int b, int c) {
+    printf("Multiplication = %d\n", a * b * c);
+}

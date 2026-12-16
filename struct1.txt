@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+struct student {
+    int Rollno;
+    char Name[30];
+    int sub1_marks, sub2_marks, sub3_marks;
+};
+
+int main() {
+    struct student s = {36, "Atharv", 88, 85, 75};
+
+    printf("Roll no = %d\n", s.Rollno);
+    printf("Name = %s\n", s.Name);
+
+    int total_marks = s.sub1_marks + s.sub2_marks + s.sub3_marks;
+
+    printf("Total marks = %d\n", total_marks);
+
+    return 0;
+}
